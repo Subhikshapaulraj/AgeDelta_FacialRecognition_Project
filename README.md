@@ -1,8 +1,5 @@
 # 🧠 Analyzing the Age Delta: Identifying Variance in Facial Recognition
 
-> ACM Research Project · University of Texas at Arlington · 2026  
-> **Authors:** Mustafa Nazeer & Muhammad Mithani
-
 ---
 
 ## 📌 Overview
